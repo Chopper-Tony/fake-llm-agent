@@ -1,6 +1,6 @@
-from agent import LlmAgent
+from agent import LLMAgent
 
 if __name__ == "__main__":
-  agent = LlmAgent()
-  reply = agent.handle("사용자", "안녕")
+  agent = LLMAgent()
+  reply = agent.handle("현정", "날씨는 어때?")
   print("응답:", reply)
